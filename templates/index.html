@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para ti 💌</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div id="card" class="card">
+        <h1 id="title">Amor…</h1>
+        <p id="text">
+            Quiero decirte algo antes de hacerte una pregunta 💭
+        </p>
+
+        <div class="image-box">
+            <img id="stepImage" src="" alt="" class="hidden">
+        </div>
+
+
+        <button id="nextBtn">Siguiente ➜</button>
+
+        <div id="question" class="hidden">
+            <h2>¿Quieres ser mi San Valentín? 💖</h2>
+
+        <div class="question-image">
+            <img src="{{ url_for('static', filename='photos/sticker5.png') }}" alt="amor">
+        </div>
+
+        <div class="buttons">
+            <button class="btn-yes" onclick="location.href='/love'">Sí 💕</button>
+            <button class="btn-no" id="noBtn">No 😅</button>
+        </div>
+
+        </div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+<div id="hearts-container"></div>
+
+</body>
+</html>

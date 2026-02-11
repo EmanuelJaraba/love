@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Te Amo 💌</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div id="hearts-container"></div>
+
+<div class="container">
+    <h1>Te amo mi amor, este es el primer regalo para San Valentin ❤️</h1>
+<div class="gallery_inc">
+    <img src="{{ url_for('static', filename='photos/foto5.jpeg') }}" alt="Nosotros">
+</div>
+
+
+    <h2>Cada vez que te haga falta puedes entrar aqui y ver cuantos dias llevamos elegiendonos y amandonos:</h2>
+    <p>Llevamos <strong>{{ dias }}</strong> días juntos 💞</p>
+
+    <h3>Algunas razones por las que te amo:</h3>
+    <ul>
+        {% for f in frases %}
+            <li>{{ f }}</li>
+        {% endfor %}
+    </ul>
+
+    <div class="gallery">
+        <img src="{{ url_for('static', filename='photos/foto1.jpeg') }}">
+        <img src="{{ url_for('static', filename='photos/foto2.jpeg') }}">
+        <img src="{{ url_for('static', filename='photos/foto3.jpeg') }}">
+        <img src="{{ url_for('static', filename='photos/foto4.jpeg') }}">
+    </div>
+
+    <p class="final">
+        Gracias por existir y por elegir estar a mi lado, al igual que yo.  
+        Te amo hoy y siempre 💌
+    </p>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+
