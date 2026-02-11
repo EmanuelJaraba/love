@@ -71,25 +71,31 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
-const heartsContainer = document.getElementById("hearts-container");
+document.addEventListener("DOMContentLoaded", function () {
 
-function createHeart() {
-    const heart = document.createElement("div");
-    heart.classList.add("heart");
-    heart.textContent = "❤️";
+    const heartsContainer = document.getElementById("hearts-container");
+    if (!heartsContainer) return;
 
-    heart.style.left = Math.random() * 100 + "vw";
-    heart.style.animationDuration = 3 + Math.random() * 3 + "s";
-    heart.style.fontSize = 16 + Math.random() * 14 + "px";
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤";
 
-    heartsContainer.appendChild(heart);
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+        heart.style.fontSize = (12 + Math.random() * 10) + "px";
 
-    setTimeout(() => {
-        heart.remove();
-    }, 6000);
-}
+        heartsContainer.appendChild(heart);
 
-setInterval(createHeart, 400);
+        setTimeout(() => {
+            heart.remove();
+        }, 10000);
+    }
+
+    setInterval(createHeart, 900);
+
+});
+
 
 
 
